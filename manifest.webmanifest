@@ -5,7 +5,7 @@
   "display": "standalone",
   "background_color": "#153D88",
   "theme_color": "#153D88",
-  "description": "Registre os dados dos animais e prepare o CSV de envio para a Alta CRIA.",
+  "description": "Registre os dados dos animais e envie para a Alta CRIA.",
   "icons": [
     {
       "src": "icon-192.png",
